@@ -92,7 +92,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-100">
+    <div className="min-h-screen text-tron-ice">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
         <Header
           handle={handle}
@@ -125,10 +125,7 @@ export default function App() {
 
               {/* Row 2: Rating Line Chart + Difficulty Bar Chart */}
               <div className="md:col-span-7">
-                <RatingChart
-                  ratingHistory={data.ratingHistory}
-                  rank={data.user.rank}
-                />
+                <RatingChart ratingHistory={data.ratingHistory} />
               </div>
 
               <div className="md:col-span-5">
@@ -142,7 +139,6 @@ export default function App() {
                 <TagsCard
                   key={data.user.handle}
                   tagDistribution={data.stats.tagDistribution}
-                  rank={data.user.rank}
                 />
               </div>
 

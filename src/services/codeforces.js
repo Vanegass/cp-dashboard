@@ -72,14 +72,14 @@ export function getRankStyle(rank) {
     return { label: 'Pupil', color: '#4ade80', bg: 'rgba(74, 222, 128, 0.12)', border: 'rgba(74, 222, 128, 0.3)' };
   }
   if (normalized.includes('newbie')) {
-    return { label: 'Newbie', color: '#a1a1aa', bg: 'rgba(161, 161, 170, 0.12)', border: 'rgba(161, 161, 170, 0.28)' };
+    return { label: 'Newbie', color: '#93b8ce', bg: 'rgba(147, 184, 206, 0.12)', border: 'rgba(147, 184, 206, 0.3)' };
   }
-  return { label: 'Unrated', color: '#71717a', bg: 'rgba(113, 113, 122, 0.12)', border: 'rgba(113, 113, 122, 0.25)' };
+  return { label: 'Unrated', color: '#557a91', bg: 'rgba(85, 122, 145, 0.12)', border: 'rgba(85, 122, 145, 0.28)' };
 }
 
 export function getRatingColor(rating) {
-  if (!rating) return '#71717a';
-  if (rating < 1200) return '#a1a1aa'; // Newbie - gray
+  if (!rating) return '#557a91';
+  if (rating < 1200) return '#93b8ce'; // Newbie - cool steel
   if (rating < 1400) return '#4ade80'; // Pupil - green
   if (rating < 1600) return '#2dd4bf'; // Specialist - cyan
   if (rating < 1900) return '#60a5fa'; // Expert - blue
